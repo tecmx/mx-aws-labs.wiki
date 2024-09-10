@@ -10,7 +10,7 @@ Tabela de Conteúdo:
 2. [[Criação de tabela para armazenamento NoSQL no serviço AWS DynamoDB | https://github.com/miguelxvr/aws-labs/blob/main/labs/Cria%C3%A7%C3%A3o-de-tabela-para-armazenamento-NoSQL-no-DynamoDB.md]]
 4. [[Criação de funções serverless usando o serviço AWS Lambda | https://github.com/miguelxvr/aws-labs/blob/main/labs/Cria%C3%A7%C3%A3o-de-fun%C3%A7%C3%B5es-serverless-usando-AWS-Lambda.md]]
 5. [[Criação de balanceador de cargas para aplicação disponível e escalável (Opcional) | https://github.com/miguelxvr/aws-labs/blob/main/labs/Cria%C3%A7%C3%A3o-de-balanceador-de-cargas-para-aplica%C3%A7%C3%A3o-escal%C3%A1vel.md]]
-6. [[Atividade 6: Descrever Instância EC2, DynamoDB e S3 via Terraform | https://github.com/miguelxvr/mx-aws-labs/blob/main/labs/Descrever%20EC2%2C%20DynamoDB%20e%20S3%20via%20Terraform.md]]
+6. [[Descrever Instância EC2, DynamoDB e S3 via Terraform | https://github.com/miguelxvr/mx-aws-labs/blob/main/labs/Descrever%20EC2%2C%20DynamoDB%20e%20S3%20via%20Terraform.md]]
 
 Arquitetura de referência:
 
